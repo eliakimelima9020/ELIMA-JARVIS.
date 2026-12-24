@@ -248,16 +248,16 @@ export default function MobileOnboarding({ onSave, onExplore }) {
         <div className="ob-inner ob-inner--intro">
           <header className="ob-hero">
             <div className="ob-orb">
-              <Orb label="JARVIS" />
+              <Orb label="ELIMA" />
               <SetupPet act="wave" className="ob-pet" />
             </div>
-            <div className="ob-word">J.A.R.V.I.S</div>
+            <div className="ob-word">ELIMA JARVIS</div>
             <h1 id="ob-title" className="ob-title">
-              Let&apos;s get you set up
+              Welcome to ELIMA JARVIS
             </h1>
             <p className="ob-lede">
-              JARVIS thinks with a cloud AI model. Connect one and it can talk with you, use your
-              apps, and run your PC and TV.
+              Your personal AI assistant. Connect your AI
+provider and configure your intelligent assistant.
             </p>
           </header>
 
